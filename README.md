@@ -1,5 +1,7 @@
 # Lintel 洱海改版
 
+[更新记录](CHANGELOG.md)
+
 面向一加平板 2 Pro、Arch Linux ARM 与 GNOME Shell 51 的菜单栏改版，基于 [eliotBenitez/lintel](https://github.com/eliotBenitez/lintel) `ca84855fb8a096fe442f3367eb71ab4d1940747e`（0.17.2）。
 
 ## 功能
